@@ -1,0 +1,296 @@
+{
+  "seed": 34,
+  "recovery": {
+    "before_restart": {
+      "loaded": 53
+    },
+    "resume": {
+      "verified": 53,
+      "loaded": 115
+    },
+    "same_count_corruption": {
+      "verified": 167,
+      "repaired": 1
+    },
+    "replay": {
+      "verified": 168
+    },
+    "correction": "revised",
+    "visible_rows": 1008,
+    "stored_rows": 1014
+  },
+  "evaluation": {
+    "outcome": "eligible_for_review",
+    "reasons": [],
+    "relative_wape_gain_pct": 35.02852,
+    "overall": {
+      "baseline": {
+        "mae": 9.56548,
+        "wape_pct": 14.53904
+      },
+      "candidate": {
+        "mae": 6.21483,
+        "wape_pct": 9.44623
+      }
+    },
+    "by_station": {
+      "canal": {
+        "baseline": {
+          "mae": 10.85714,
+          "wape_pct": 28.59831
+        },
+        "candidate": {
+          "mae": 6.86025,
+          "wape_pct": 18.07027
+        }
+      },
+      "garden": {
+        "baseline": {
+          "mae": 7.0,
+          "wape_pct": 11.90765
+        },
+        "candidate": {
+          "mae": 5.35697,
+          "wape_pct": 9.1127
+        }
+      },
+      "market": {
+        "baseline": {
+          "mae": 9.10714,
+          "wape_pct": 16.53696
+        },
+        "candidate": {
+          "mae": 5.17655,
+          "wape_pct": 9.3997
+        }
+      },
+      "museum": {
+        "baseline": {
+          "mae": 12.32143,
+          "wape_pct": 15.38119
+        },
+        "candidate": {
+          "mae": 7.71616,
+          "wape_pct": 9.6323
+        }
+      },
+      "port": {
+        "baseline": {
+          "mae": 9.28571,
+          "wape_pct": 12.22954
+        },
+        "candidate": {
+          "mae": 6.20859,
+          "wape_pct": 8.17689
+        }
+      },
+      "university": {
+        "baseline": {
+          "mae": 8.82143,
+          "wape_pct": 10.15208
+        },
+        "candidate": {
+          "mae": 5.97047,
+          "wape_pct": 6.87107
+        }
+      }
+    },
+    "folds": [
+      {
+        "first_test_day": "2025-05-26",
+        "last_train_label": "2025-05-24",
+        "n_train": 666,
+        "n_test": 42,
+        "baseline": {
+          "mae": 12.02381,
+          "wape_pct": 19.08541
+        },
+        "candidate": {
+          "mae": 6.78325,
+          "wape_pct": 10.76706
+        }
+      },
+      {
+        "first_test_day": "2025-06-02",
+        "last_train_label": "2025-05-31",
+        "n_train": 708,
+        "n_test": 42,
+        "baseline": {
+          "mae": 10.16667,
+          "wape_pct": 15.29918
+        },
+        "candidate": {
+          "mae": 5.89655,
+          "wape_pct": 8.87335
+        }
+      },
+      {
+        "first_test_day": "2025-06-09",
+        "last_train_label": "2025-06-07",
+        "n_train": 750,
+        "n_test": 42,
+        "baseline": {
+          "mae": 8.78571,
+          "wape_pct": 13.22581
+        },
+        "candidate": {
+          "mae": 5.316,
+          "wape_pct": 8.00257
+        }
+      },
+      {
+        "first_test_day": "2025-06-16",
+        "last_train_label": "2025-06-14",
+        "n_train": 792,
+        "n_test": 42,
+        "baseline": {
+          "mae": 7.28571,
+          "wape_pct": 10.82803
+        },
+        "candidate": {
+          "mae": 6.86352,
+          "wape_pct": 10.20057
+        }
+      }
+    ],
+    "n_predictions": 168
+  },
+  "fixed_port": {
+    "outcome": "hold",
+    "reasons": [
+      "port: MAE regression exceeds one rental"
+    ],
+    "relative_wape_gain_pct": 24.39546,
+    "overall": {
+      "baseline": {
+        "mae": 8.01786,
+        "wape_pct": 13.46058
+      },
+      "candidate": {
+        "mae": 6.06186,
+        "wape_pct": 10.17681
+      }
+    },
+    "by_station": {
+      "canal": {
+        "baseline": {
+          "mae": 10.85714,
+          "wape_pct": 28.59831
+        },
+        "candidate": {
+          "mae": 7.47824,
+          "wape_pct": 19.6981
+        }
+      },
+      "garden": {
+        "baseline": {
+          "mae": 7.0,
+          "wape_pct": 11.90765
+        },
+        "candidate": {
+          "mae": 5.79317,
+          "wape_pct": 9.85472
+        }
+      },
+      "market": {
+        "baseline": {
+          "mae": 9.10714,
+          "wape_pct": 16.53696
+        },
+        "candidate": {
+          "mae": 5.82695,
+          "wape_pct": 10.58072
+        }
+      },
+      "museum": {
+        "baseline": {
+          "mae": 12.32143,
+          "wape_pct": 15.38119
+        },
+        "candidate": {
+          "mae": 8.47623,
+          "wape_pct": 10.58112
+        }
+      },
+      "port": {
+        "baseline": {
+          "mae": 0.0,
+          "wape_pct": 0.0
+        },
+        "candidate": {
+          "mae": 2.53689,
+          "wape_pct": 6.57711
+        }
+      },
+      "university": {
+        "baseline": {
+          "mae": 8.82143,
+          "wape_pct": 10.15208
+        },
+        "candidate": {
+          "mae": 6.2597,
+          "wape_pct": 7.20393
+        }
+      }
+    },
+    "folds": [
+      {
+        "first_test_day": "2025-05-26",
+        "last_train_label": "2025-05-24",
+        "n_train": 666,
+        "n_test": 42,
+        "baseline": {
+          "mae": 10.16667,
+          "wape_pct": 17.71784
+        },
+        "candidate": {
+          "mae": 7.19491,
+          "wape_pct": 12.53886
+        }
+      },
+      {
+        "first_test_day": "2025-06-02",
+        "last_train_label": "2025-05-31",
+        "n_train": 708,
+        "n_test": 42,
+        "baseline": {
+          "mae": 8.40476,
+          "wape_pct": 14.06935
+        },
+        "candidate": {
+          "mae": 5.51964,
+          "wape_pct": 9.23974
+        }
+      },
+      {
+        "first_test_day": "2025-06-09",
+        "last_train_label": "2025-06-07",
+        "n_train": 750,
+        "n_test": 42,
+        "baseline": {
+          "mae": 7.21429,
+          "wape_pct": 12.01427
+        },
+        "candidate": {
+          "mae": 5.37524,
+          "wape_pct": 8.95162
+        }
+      },
+      {
+        "first_test_day": "2025-06-16",
+        "last_train_label": "2025-06-14",
+        "n_train": 792,
+        "n_test": 42,
+        "baseline": {
+          "mae": 6.28571,
+          "wape_pct": 10.28839
+        },
+        "candidate": {
+          "mae": 6.15766,
+          "wape_pct": 10.07879
+        }
+      }
+    ],
+    "n_predictions": 168
+  }
+}
